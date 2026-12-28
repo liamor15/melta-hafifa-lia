@@ -1,10 +1,24 @@
 //import { DocumentNotFoundError } from "../../utils/errors.js";
+import { driver } from "../../utils/neo4j.js";
 import { IProducts } from "./interface.js";
 // import { UserModel } from './model.js';
 
 export class ProductsManager {
-  static async getByQuery(_query: Partial<IProducts>, _step: number, _limit?: number,) {
-    //TODO: NEO4J REQUESTS
+  static async getByQuery(
+    query: Partial<IProducts>,
+    _step: number,
+    _limit?: number,
+  ) {
+    const cypherQuery = `
+      MATCH (p:Product)
+      WHERE p.name = $name
+      RETURN p
+    `;
+
+    const result = await driver.executeQuery(cypherQuery, { name: query.name});
+
+    return result
+
   }
 
   static async getCount(_query: Partial<IProducts>) {

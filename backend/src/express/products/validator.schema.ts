@@ -7,7 +7,7 @@ export const getByQueryRequestSchema = z.object({
     body: z.object({}),
     query: z
         .object({
-            ...ProductsSchema.shape,
+            ...ProductsSchema.partial().shape,
             step: z.coerce.number().min(0).default(0),
             limit: z.coerce.number().optional(),
         }),
