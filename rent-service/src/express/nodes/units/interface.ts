@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const ProductsSchema = z.object({
+export const UnitsSchema = z.object({
     id: z.string(),
     name: z.string(),
     category: z.string().optional(),
@@ -11,7 +11,7 @@ export const ProductsSchema = z.object({
     available: z.boolean().optional()
 });
 
-export type IProducts = z.infer<typeof ProductsSchema>;
+export type IProducts = z.infer<typeof UnitsSchema>;
 
 
 

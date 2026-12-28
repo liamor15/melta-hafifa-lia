@@ -1,13 +1,13 @@
 import { z } from 'zod';
 import { zodNeo4jId } from '../../utils/zod.js';
-import { ProductsSchema } from './interface.js';
+import { UnitsSchema } from './interface.js';
 
 // GET /api/products
 export const getByQueryRequestSchema = z.object({
     body: z.object({}),
     query: z
         .object({
-            ...ProductsSchema.partial().shape,
+            ...UnitsSchema.partial().shape,
             step: z.coerce.number().min(0).default(0),
             limit: z.coerce.number().optional(),
         }),
@@ -17,7 +17,7 @@ export const getByQueryRequestSchema = z.object({
 // GET /api/products/count
 export const getCountRequestSchema = z.object({
     body: z.object({}),
-    query: ProductsSchema.partial(),
+    query: UnitsSchema.partial(),
     params: z.object({}),
 });
 
@@ -32,14 +32,14 @@ export const getByIdRequestSchema = z.object({
 
 // POST /api/products
 export const createOneRequestSchema = z.object({
-    body: ProductsSchema,
+    body: UnitsSchema,
     query: z.object({}),
     params: z.object({}),
 });
 
 // PUT /api/products/:id
 export const updateOneRequestSchema = z.object({
-    body: ProductsSchema.partial(),
+    body: UnitsSchema.partial(),
     query: z.object({}),
     params: z.object({
         id: zodNeo4jId,

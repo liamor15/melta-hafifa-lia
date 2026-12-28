@@ -1,0 +1,42 @@
+version: '3.4'
+
+services:
+  mongo:
+    image: mongo:6.0.11
+    ports:
+      - 27017:27017
+
+  neo4j:
+    image: neo4j:latest
+    volumes:
+        - /$HOME/neo4j/logs:/logs
+        - /$HOME/neo4j/conf:/conf
+        - /$HOME/neo4j/data:/data
+        - /$HOME/neo4j/plugins:/plugins
+    environment:
+        - NEO4J_AUTH=neo4j/password123
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    restart: always
+
+  users:
+    build: .
+    environment:
+      PORT: 8000
+      MONGO_URI: mongodb://mongo
+    ports:
+      - 8000:8000
+  
+  rent:
+    build: .
+    environment:
+      PORT: 8000
+      NEO4J_URI: bolt://localhost:7687
+    ports:
+      - 8000:8000
+
+  frontend:
+    
+
+  
