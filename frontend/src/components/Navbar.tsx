@@ -24,25 +24,25 @@ export const Navbar = () => {
             Home
           </Button>
           <Button
-            variant={location.pathname === "/employees" ? "contained" : "text"}
+            variant={location.pathname === "/units" ? "contained" : "text"}
             sx={{ color: "white" }}
-            onClick={() => navigate("/employees")}
+            onClick={() => navigate("/units")}
           >
-            Employees
+            Units
           </Button>
           <Button
-            variant={location.pathname === "/sales" ? "contained" : "text"}
+            variant={location.pathname === "/rents" ? "contained" : "text"}
             sx={{ color: "white" }}
-            onClick={() => navigate("/sales")}
+            onClick={() => navigate("/rents")}
           >
-            Sales
+            Rents
           </Button>
           <Button
-            variant={location.pathname === "/products" ? "contained" : "text"}
+            variant={location.pathname === "/cars" ? "contained" : "text"}
             sx={{ color: "white" }}
-            onClick={() => navigate("/products")}
+            onClick={() => navigate("/cars")}
           >
-            Products
+            Cars
           </Button>
           <Button
             variant={location.pathname === "/userinfo" ? "contained" : "text"}
