@@ -3,15 +3,15 @@ import { driver } from "../../utils/neo4j.js";
 import { IProducts } from "./interface.js";
 // import { UserModel } from './model.js';
 
-export class ProductsManager {
+export class UnitsManager {
   static async getByQuery(
     query: Partial<IProducts>,
     _step: number,
     _limit?: number,
   ) {
     const cypherQuery = `
-      MATCH (p:Product)
-      WHERE p.name = $name
+      MATCH (u:Unit)
+      WHERE u.name = $name
       RETURN p
     `;
 

@@ -15,6 +15,7 @@ const initializeMongo = async () => {
 
 
 const main = async () => {
+    console.log("starting server")
     await initializeMongo();
 
     const server = new Server(service.port);
