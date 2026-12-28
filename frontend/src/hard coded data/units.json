@@ -1,0 +1,37 @@
+[
+  {
+    "id": "unit-001",
+    "name": "Alpha Unit",
+    "corp": "Infantry",
+    "soldiersCount": 120,
+    "establishedAt": "1995-04-12"
+  },
+  {
+    "id": "unit-002",
+    "name": "Bravo Unit",
+    "corp": "Armored Corps",
+    "soldiersCount": 85,
+    "establishedAt": "2001-08-20"
+  },
+  {
+    "id": "unit-003",
+    "name": "Charlie Unit",
+    "corp": "Engineering Corps",
+    "soldiersCount": 60,
+    "establishedAt": "1988-11-05"
+  },
+  {
+    "id": "unit-004",
+    "name": "Delta Unit",
+    "corp": "Air Defense",
+    "soldiersCount": 95,
+    "establishedAt": "2010-02-15"
+  },
+  {
+    "id": "unit-005",
+    "name": "Echo Unit",
+    "corp": "Communications Corps",
+    "soldiersCount": 45,
+    "establishedAt": "2016-06-01"
+  }
+]

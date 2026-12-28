@@ -1,0 +1,32 @@
+[
+  {
+    "id": "car-001",
+    "brand": "Toyota",
+    "manufactureDate": "2020-03-15",
+    "amount": 5
+  },
+  {
+    "id": "car-002",
+    "brand": "Hyundai",
+    "manufactureDate": "2022-07-10",
+    "amount": 8
+  },
+  {
+    "id": "car-003",
+    "brand": "Tesla",
+    "manufactureDate": "2023-01-25",
+    "amount": 3
+  },
+  {
+    "id": "car-004",
+    "brand": "BMW",
+    "manufactureDate": "2021-09-18",
+    "amount": 2
+  },
+  {
+    "id": "car-005",
+    "brand": "Kia",
+    "manufactureDate": "2019-11-30",
+    "amount": 6
+  }
+]

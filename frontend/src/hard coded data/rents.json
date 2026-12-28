@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rent-001",
+    "rentingUnit": "unit-001",
+    "cost": 450,
+    "dateOfRent": "2026-01-10"
+  },
+  {
+    "id": "rent-002",
+    "rentingUnit": "unit-002",
+    "cost": 720,
+    "dateOfRent": "2026-01-15"
+  },
+  {
+    "id": "rent-003",
+    "rentingUnit": "unit-003",
+    "cost": 380,
+    "dateOfRent": "2026-02-01"
+  },
+  {
+    "id": "rent-004",
+    "rentingUnit": "unit-004",
+    "cost": 950,
+    "dateOfRent": "2026-02-12"
+  },
+  {
+    "id": "rent-005",
+    "rentingUnit": "unit-001",
+    "cost": 510,
+    "dateOfRent": "2026-03-05"
+  }
+]
